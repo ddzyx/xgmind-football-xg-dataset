@@ -7,13 +7,14 @@
 
 > *Compiled from publicly available sports statistics and processed by XG Mind Data Engine ([https://xgmind.com](https://xgmind.com/)).*
 
-Weekly updated, normalized historical match statistics, expected goals (xG) benchmark, and cross-league empirical baselines compiled from **90,791 completed official fixtures**.
+Weekly updated, normalized historical match statistics, expected goals (xG) archive (30-day lag cutoff for open distribution), and cross-league empirical baselines compiled from **90,791 completed official fixtures**.
 
-- **xG Match Records**: **26,827 completed fixtures** with non-null `xg_home` & `xg_away` (26,827 verified)
+- **xG Match Archive (30-day lag)**: **25,190 completed fixtures** with non-null `xg_home` & `xg_away` (25,190 verified; anonymized `QXC-*` `match_id`)
 - **League Empirical Baselines**: **99 competitions** aggregated in `league_empirical_benchmarks.csv`
-- **Last Automated Sync**: 2026-12-06 07:07 UTC
-- **Files**: `data/european_football_xg_matches.parquet` (full dataset), `data/european_football_xg_matches.csv` (full 26,827 xG fixtures), `data/league_empirical_benchmarks.csv`
+- **Last Automated Sync**: 2026-12-06 07:26 UTC
+- **Files**: `data/european_football_xg_matches.parquet` (full 30-day lagged archive), `data/european_football_xg_matches.csv` (full 25,190 xG fixtures), `data/league_empirical_benchmarks.csv`
 - **Academic Citation (Harvard Dataverse)**: [10.7910/DVN/IJ84J8](https://doi.org/10.7910/DVN/IJ84J8) ([Harvard Dataverse Landing Page](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IJ84J8))
+- **Fresh <30-Day & Pre-Match Live Data**: Available via [QiuXiaoCe Live Data API](https://www.qiuxiaoce.com/data-account/) (500 free trial credits).
 
 ## Column Schema (`european_football_xg_matches`)
 
