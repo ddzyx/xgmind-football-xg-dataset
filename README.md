@@ -1,4 +1,4 @@
-# XG Mind — Open Historical Football Match & xG Dataset
+# XG Mind — Open Historical Football Match & xG Benchmark Dataset
 
 [![Harvard Dataverse DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FIJ84J8-1e40af)](https://doi.org/10.7910/DVN/IJ84J8)
 [![Terminal](https://img.shields.io/badge/XG%20Mind-xgmind.com-10b981)](https://xgmind.com/)
@@ -7,14 +7,15 @@
 
 > *Compiled from publicly available sports statistics and processed by XG Mind Data Engine ([https://xgmind.com](https://xgmind.com/)).*
 
-Weekly updated, normalized historical match statistics and expected goals (xG) benchmark covering **completed** fixtures across major European competitions (Premier League, La Liga, Serie A, Bundesliga, Ligue 1, UEFA Champions League, Europa League, and top domestic leagues).
+Weekly updated, normalized historical match statistics, expected goals (xG) benchmark, and cross-league empirical baselines compiled from **90,791 completed official fixtures**.
 
-- **Dataset Size**: **4,000 completed fixtures** (**3,810 matches** with non-null `xg_home` / `xg_away`)
-- **Last Automated Sync**: 2026-11-28 20:30 UTC
-- **Formats**: CSV (`data/european_football_xg_matches.csv`) + Parquet (`data/european_football_xg_matches.parquet`)
+- **xG Match Records**: **26,827 completed fixtures** with non-null `xg_home` & `xg_away` (26,827 verified)
+- **League Empirical Baselines**: **99 competitions** aggregated in `league_empirical_benchmarks.csv`
+- **Last Automated Sync**: 2026-12-06 07:07 UTC
+- **Files**: `data/european_football_xg_matches.parquet` (full dataset), `data/european_football_xg_matches.csv` (full 26,827 xG fixtures), `data/league_empirical_benchmarks.csv`
 - **Academic Citation (Harvard Dataverse)**: [10.7910/DVN/IJ84J8](https://doi.org/10.7910/DVN/IJ84J8) ([Harvard Dataverse Landing Page](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IJ84J8))
 
-## Column Schema
+## Column Schema (`european_football_xg_matches`)
 
 | Column | Description |
 | :--- | :--- |
@@ -25,10 +26,11 @@ Weekly updated, normalized historical match statistics and expected goals (xG) b
 | `shots_total_*`, `shots_on_target_*`, `corners_*`, `possession_*` | Match technical statistics |
 | `total_goals`, `result` | Derived total goals and `H`/`D`/`A` full-time outcome |
 
-## Official Links
+## Official Links & Live API Access
 
 - **XG Mind Terminal**: https://xgmind.com/
 - **Public Verification Ledger**: https://xgmind.com/performance/
+- **Chinese Open Benchmark & Audited Ledger**: https://www.qiuxiaoce.com/open-benchmark/
+- **Live Pre-Match Data API (500 Free Trial Credits)**: https://www.qiuxiaoce.com/data-account/
 - **Methodology & Calibration**: https://xgmind.com/methodology/
-- **Research Blog**: https://xgmind.com/blog/
 - **Harvard Dataverse DOI**: https://doi.org/10.7910/DVN/IJ84J8
