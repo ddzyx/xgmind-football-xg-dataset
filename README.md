@@ -7,12 +7,12 @@
 
 > *Compiled from publicly available sports statistics and processed by XG Mind Data Engine ([https://xgmind.com](https://xgmind.com/)).*
 
-Daily updated normalized historical match statistics, expected goals (xG) archive (30-day lag cutoff for open distribution), and cross-league empirical baselines compiled from **91,791 completed official fixtures** (GitHub mirrors sync daily; Hugging Face and Kaggle sync weekly on Sundays).
+Daily updated normalized historical match statistics, expected goals (xG) archive (30-day lag cutoff for open distribution), and cross-league empirical baselines compiled from **91,870 completed official fixtures** (GitHub mirrors sync daily; Hugging Face and Kaggle sync weekly on Sundays).
 
-- **xG Match Archive (30-day lag)**: **25,563 completed fixtures** with non-null `xg_home` & `xg_away` (25,563 verified; anonymized `QXC-*` `match_id`)
+- **xG Match Archive (30-day lag)**: **25,595 completed fixtures** with non-null `xg_home` & `xg_away` (25,595 verified; anonymized `QXC-*` `match_id`)
 - **League Empirical Baselines**: **113 competitions** aggregated in `league_empirical_benchmarks.csv`
-- **Last Automated Sync**: 2026-12-12 20:30 UTC
-- **Files**: `data/european_football_xg_matches.parquet` (full 30-day lagged archive), `data/european_football_xg_matches.csv` (full 25,563 xG fixtures), `data/league_empirical_benchmarks.csv`
+- **Last Automated Sync**: 2026-12-13 11:39 UTC
+- **Files**: `data/european_football_xg_matches.parquet` (full 30-day lagged archive), `data/european_football_xg_matches.csv` (full 25,595 xG fixtures), `data/league_empirical_benchmarks.csv`
 - **Academic Citation (Harvard Dataverse)**: [10.7910/DVN/IJ84J8](https://doi.org/10.7910/DVN/IJ84J8) ([Harvard Dataverse Landing Page](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IJ84J8))
 - **Fresh <30-Day & Pre-Match Live Data**: Available via [QiuXiaoCe Live Data API](https://www.qiuxiaoce.com/data-account/) (500 free trial credits).
 
@@ -20,7 +20,7 @@ Daily updated normalized historical match statistics, expected goals (xG) archiv
 
 | Column | Description |
 | :--- | :--- |
-| `match_id`, `match_date`, `season_year`, `league`, `round` | Normalized competition & kickoff metadata |
+| `match_id`, `match_date`, `season_year`, `league_code`, `league`, `country`, `round` | Normalized competition (anonymized `QXC-LG-*` code + country) & kickoff metadata |
 | `home_team`, `away_team` | Standardized club names |
 | `home_score`, `away_score`, `half_home_score`, `half_away_score` | Official full-time and half-time goals |
 | `xg_home`, `xg_away` | Expected goals (xG) |
