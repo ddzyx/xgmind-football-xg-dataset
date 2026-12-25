@@ -7,12 +7,12 @@
 
 > *Compiled from publicly available sports statistics and processed by XG Mind Data Engine ([https://xgmind.com](https://xgmind.com/)).*
 
-Daily updated normalized historical match statistics, expected goals (xG) archive (30-day lag cutoff for open distribution), and cross-league empirical baselines compiled from **106,024 completed official fixtures** (GitHub mirrors sync daily; Hugging Face and Kaggle sync weekly on Sundays).
+Daily updated normalized historical match statistics, expected goals (xG) archive (30-day lag cutoff for open distribution), and cross-league empirical baselines compiled from **106,041 completed official fixtures** (GitHub mirrors sync daily; Hugging Face and Kaggle sync weekly on Sundays).
 
-- **xG Match Archive (30-day lag)**: **26,228 completed fixtures** with non-null `xg_home` & `xg_away` (26,228 verified; anonymized `QXC-*` `match_id`)
-- **League Empirical Baselines**: **127 competitions** aggregated in `league_empirical_benchmarks.csv`
-- **Last Automated Sync**: 2026-12-24 20:30 UTC
-- **Files**: `data/european_football_xg_matches.parquet` (full 30-day lagged archive), `data/european_football_xg_matches.csv` (full 26,228 xG fixtures), `data/league_empirical_benchmarks.csv`
+- **xG Match Archive (30-day lag)**: **26,272 completed fixtures** with non-null `xg_home` & `xg_away` (26,272 verified; anonymized `QXC-*` `match_id`)
+- **League Empirical Baselines**: **128 competitions** aggregated in `league_empirical_benchmarks.csv`
+- **Last Automated Sync**: 2026-12-25 20:30 UTC
+- **Files**: `data/european_football_xg_matches.parquet` (full 30-day lagged archive), `data/european_football_xg_matches.csv` (full 26,272 xG fixtures), `data/league_empirical_benchmarks.csv`
 - **Academic Citation (Harvard Dataverse)**: [10.7910/DVN/IJ84J8](https://doi.org/10.7910/DVN/IJ84J8) ([Harvard Dataverse Landing Page](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IJ84J8))
 - **Fresh <30-Day & Pre-Match Live Data**: Available via [QiuXiaoCe Live Data API](https://www.qiuxiaoce.com/data-account/) (500 free trial credits).
 
